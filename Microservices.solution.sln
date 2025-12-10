@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{DFFFAAAA-BBA3-47F0-95CF-410B33382C1B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{B373193B-C785-4063-9BBA-F644186C25B0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApiGateway", "ApiGateway", "{A0CCD288-0444-4F84-A9BD-A484401B35FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanguageService", "LanguageService\LanguageService.csproj", "{C32EBA38-E63C-4D01-A651-4A2B81E827A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SiteService", "SiteService\SiteService.csproj", "{7B7BE364-5222-4909-AB3F-F0931E63438F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C32EBA38-E63C-4D01-A651-4A2B81E827A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C32EBA38-E63C-4D01-A651-4A2B81E827A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C32EBA38-E63C-4D01-A651-4A2B81E827A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C32EBA38-E63C-4D01-A651-4A2B81E827A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B7BE364-5222-4909-AB3F-F0931E63438F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B7BE364-5222-4909-AB3F-F0931E63438F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B7BE364-5222-4909-AB3F-F0931E63438F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B7BE364-5222-4909-AB3F-F0931E63438F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C32EBA38-E63C-4D01-A651-4A2B81E827A6} = {DFFFAAAA-BBA3-47F0-95CF-410B33382C1B}
+		{7B7BE364-5222-4909-AB3F-F0931E63438F} = {DFFFAAAA-BBA3-47F0-95CF-410B33382C1B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB4829C0-CFF8-4776-9FDD-B25DD91CCF47}
+	EndGlobalSection
+EndGlobal
